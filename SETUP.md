@@ -10,11 +10,12 @@
 3. Create a virtual environment: `py -m venv .venv`
 4. Activate it: `.venv\\Scripts\\Activate.ps1`
 5. Install: `python -m pip install -r requirements.txt`
-6. Create tables: `python manage.py migrate`
-7. Load curriculum: `python manage.py seed_courses`
-8. Create admin: `python manage.py createsuperuser`
-9. Run: `python manage.py runserver`
-10. Open http://127.0.0.1:8000/
+6. Generate the initial app migration: `python manage.py makemigrations learning`
+7. Create tables: `python manage.py migrate`
+8. Load curriculum: `python manage.py seed_courses`
+9. Create admin: `python manage.py createsuperuser`
+10. Run: `python manage.py runserver`
+11. Open http://127.0.0.1:8000/
 
 Register a learner account from the home page. Visit `/admin/` with the superuser account to edit courses, lessons and questions.
 
